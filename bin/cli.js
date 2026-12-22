@@ -3,6 +3,11 @@ import { readFileSync } from "node:fs";
 import { check } from "../index.js";
 
 const file = process.argv[2];
+if (file === "-v" || file === "--version") {
+  const pkg = JSON.parse(readFileSync(new URL("../package.json", import.meta.url), "utf8"));
+  console.log(pkg.version);
+  process.exit(0);
+}
 if (!file || file === "-h" || file === "--help") {
   console.log("Usage: tokenomics-check <token.json> [--json]\n\nExample config: https://www.npmjs.com/package/@blockchainappfactory/tokenomics-check");
   process.exit(0);
