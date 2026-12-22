@@ -12,7 +12,7 @@
     }
   },
   "bin": {
-    "tokenomics-check": "./bin/cli.js"
+    "tokenomics-check": "bin/cli.js"
   },
   "files": [
     "index.js",
