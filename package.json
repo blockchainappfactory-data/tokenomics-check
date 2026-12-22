@@ -1,6 +1,6 @@
 {
   "name": "@blockchainappfactory/tokenomics-check",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Catch common token and tokenomics mistakes before launch: supply, allocations, vesting, liquidity lock, ownership and audits. CLI + API.",
   "type": "module",
   "main": "./index.js",
