@@ -1,0 +1,18 @@
+{
+  "name": "@blockchainappfactory/tokenomics-check",
+  "version": "0.1.0",
+  "description": "Catch common token and tokenomics mistakes before launch: supply, allocations, vesting, liquidity lock, ownership and audits. CLI + API.",
+  "type": "module",
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "exports": { ".": { "types": "./index.d.ts", "default": "./index.js" } },
+  "bin": { "tokenomics-check": "./bin/cli.js" },
+  "files": ["index.js", "index.d.ts", "bin", "examples", "README.md", "LICENSE"],
+  "engines": { "node": ">=18" },
+  "scripts": { "test": "node test.js" },
+  "keywords": ["tokenomics", "token", "erc20", "crypto", "web3", "token-launch", "vesting", "audit", "validator", "cli", "blockchain"],
+  "author": "Blockchain App Factory (https://www.blockchainappfactory.com)",
+  "homepage": "https://www.blockchainappfactory.com",
+  "repository": { "type": "git", "url": "git+https://github.com/blockchainappfactory-data/tokenomics-check.git" },
+  "license": "MIT"
+}
